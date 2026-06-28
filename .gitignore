@@ -17,6 +17,15 @@ env/
 # Generated data + model cache (rebuild with `python -m wcpredictor.pipeline build`)
 cache/
 
+# Node / Next.js (frontend)
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+
 # OS / editor
 .DS_Store
 .idea/

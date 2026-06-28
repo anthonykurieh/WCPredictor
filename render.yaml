@@ -1,0 +1,19 @@
+# Render blueprint for the WC Predictor API.
+# Deploy: push to GitHub, then in Render "New > Blueprint" and point at this repo.
+services:
+  - type: web
+    name: wcpredictor-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 8000
+      # Optional — enables AI match previews. Set in the Render dashboard.
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      # Optional — enables live bookmaker odds.
+      - key: ODDS_API_KEY
+        sync: false

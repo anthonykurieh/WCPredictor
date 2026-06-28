@@ -59,6 +59,25 @@ One-off prediction from the CLI:
 python -m wcpredictor.pipeline predict Brazil Argentina
 ```
 
+## Web app (Next.js + FastAPI, deployable to Vercel)
+
+Alongside the Streamlit dashboard, the same model powers a split web stack you
+can host publicly:
+
+- `backend/` — a **FastAPI** layer over `wcpredictor` (same predictions, sim,
+  betting, ratings, observability, StatsBomb viz). Runs on Render.
+- `frontend/` — a **Next.js** UI mirroring all seven tabs. Runs on Vercel.
+
+```bash
+# backend
+pip install -r backend/requirements.txt
+uvicorn backend.main:app --reload --port 8000
+# frontend
+cd frontend && npm install && npm run dev
+```
+
+Full hosting walkthrough (Vercel + Render): see [DEPLOY.md](DEPLOY.md).
+
 ## Generative features (optional)
 
 The statistical core needs **no API keys**. To enable AI previews, news/injury

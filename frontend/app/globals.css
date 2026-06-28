@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html, body {
+  background-color: #0b0f14;
+  color: #e6edf3;
+}
+
+/* thin custom scrollbar to match the dark analytics look */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0b0f14; }
+::-webkit-scrollbar-thumb { background: #222b36; border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: #2e3a48; }
+
+.js-plotly-plot .plotly .modebar { display: none !important; }
+
+table.data { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.data th, table.data td {
+  padding: 7px 10px; text-align: left; border-bottom: 1px solid #1b232d;
+  white-space: nowrap;
+}
+table.data th { color: #8b97a5; font-weight: 600; position: sticky; top: 0; background: #11161d; }
+table.data tr:hover td { background: #131a22; }
