@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.local
+
+# Generated data + model cache (rebuild with `python -m wcpredictor.pipeline build`)
+cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
